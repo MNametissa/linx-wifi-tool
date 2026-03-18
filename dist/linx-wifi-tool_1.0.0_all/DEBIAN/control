@@ -1,0 +1,10 @@
+Package: linx-wifi-tool
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Codex Builder <codex@example.invalid>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, python3-qrcode, python3-pil, network-manager
+Description: Taskbar Wi-Fi password viewer with QR code for Cinnamon
+ A small GTK utility that shows the current Wi-Fi password, renders a
+ scannable QR code, and installs a Cinnamon tray autostart entry.

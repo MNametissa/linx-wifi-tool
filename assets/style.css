@@ -1,0 +1,4 @@
+.card {
+  border-radius: 18px;
+  background: alpha(@accent_bg_color, 0.08);
+}
